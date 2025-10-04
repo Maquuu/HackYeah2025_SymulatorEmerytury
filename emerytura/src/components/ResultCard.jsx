@@ -43,9 +43,13 @@ export default function ResultCard({ estimate, params, colors }) {
             Brakuje około <strong>{formatCurrency(Math.round(params.expectedMonthly - monthlyNominal))}</strong>. Aby
             osiągnąć oczekiwaną kwotę, rozważ wydłużenie pracy o ~{yearsToMeetExpectation} lat.
           </div>
+          
         )}
       </div>
-
+<div className="warn">
+            Brakuje około <strong>{formatCurrency(Math.round(params.expectedMonthly - monthlyNominal))}</strong>. Aby
+            osiągnąć oczekiwaną kwotę, rozważ wydłużenie pracy o ~{yearsToMeetExpectation} lat.
+          </div>
       <div className="controls">
         <button
           onClick={() => {
